@@ -8,10 +8,9 @@
 
 ### Sobre mí
 
-- ⚙️ Soy un humilde editor de bots.
+- ⚙️ Soy un creador de páginas web con HTML, JS, CSS y creador de bots para WT
 - 🐻‍❄️ Sí, todavía manco… pero con ganas de aprender.
-- 🧠 Cada línea de código es un paso más.
-- ⏳ Paciencia + Café = progreso.
+- 🧠 Cada línea de código es un paso más XD.
 - ✨ Gracias por leer esta wea, xd
 - 💥 Me gustan los bugs... cuando no rompen todo :V
 
@@ -19,14 +18,15 @@
 
 ### Cosas que uso (o intento usar bien):
 
-✏️ **Javascript**
-- 🤖 **Bots para WhatsApp** 
+✏️ **HTML, JS, CSS**
+- 🤖 **Bots para WhatsApp**
+- 🌐 **Páginas web HTML, JS, CSS** 
 
 ---
 
 ### Frase random del día:
 
-> _"No importa si eres lento… mientras no te detengas."_
+> _"No importa si eres lento… mientras no te se te corte internet XD."_
 
 ---
 
